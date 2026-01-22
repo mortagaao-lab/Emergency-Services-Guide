@@ -1,0 +1,57 @@
+:root{
+  --brand: #0d6efd;      /* لون أساسي */
+  --brand-2: #198754;    /* لون مساعد */
+  --bg-soft: #f6f8fb;    /* خلفيات ناعمة */
+  --text-dark: #111827;  /* لون النص */
+}
+
+html { scroll-behavior: smooth; }
+
+body{
+  color: var(--text-dark);
+  background: #fff;
+}
+
+section{
+  scroll-margin-top: 90px; /* عشان الهيدر ما يغطي العناوين */
+}
+
+/* Hero */
+.hero{
+  min-height: 70vh;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("../assets/images/hero.jpg") center/cover no-repeat;
+}
+
+/* Navbar - تحسين الشكل */
+header{ backdrop-filter: blur(6px); }
+
+.navbar .nav-link{ font-weight: 600; }
+
+.navbar .nav-link:hover{
+  color: var(--brand);
+}
+
+/* Cards - ظل ناعم للكروت (Services + Updates) */
+.p-4.border.rounded,
+.update-card{
+  border: 1px solid rgba(0,0,0,.06) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+}
+
+/* Updates Hover - حركة وظل */
+.update-card{
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.update-card:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0,0,0,.12);
+}
+#services, #updates{
+  background: var(--bg-soft);
+  border-radius: 24px;
+  padding: 48px 24px;
+}
+
+

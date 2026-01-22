@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل خدمات الطوارئ</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ****************************************
+    Header & Navigation
+    - شريط علوي ثابت Sticky
+    - روابط داخلية Anchors للتنقل بين الأقسام
+  ********************************************* -->
+  <header class="sticky-top bg-white shadow-sm">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand fw-bold" href="#home">دليل الطوارئ</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">الخدمات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#centers">المراكز</a></li>
+          <li class="nav-item"><a class="nav-link" href="#updates">التحديثات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#media">فيديو</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- *********************************************
+      Home / Landing (Hero)
+      - صورة خلفية (Hero Image)
+      - عنوان + وصف
+      - CTA Buttons للانتقال للمراكز/التواصل
+    **********************************************-->
+    <section id="home" class="hero d-flex align-items-center">
+      <div class="container text-white py-5">
+        <h1 class="fw-bold">دليل خدمات الطوارئ</h1>
+        <p class="lead">
+          اعثر بسرعة على نقاط المياه والمخابز والصيدليات والعيادات والشحن والإغاثة حسب المنطقة والحالة.
+        </p>
+
+        <div class="d-flex gap-2 flex-wrap">
+          <a class="btn btn-warning" href="#centers">عرض المراكز</a>
+          <a class="btn btn-outline-light" href="#contact">اتصل بنا / إبلاغ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ************************************
+      Services
+      - عرض الخدمات
+      - أيقونات Font Awesome
+    ***************************************** -->
+    <section id="services" class="container py-5">
+      <h2 class="mb-4">الخدمات التي يغطيها الدليل</h2>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="p-4 border rounded h-100">
+            <i class="fa-solid fa-droplet fa-2x mb-3"></i>
+            <h5>نقاط مياه</h5>
+            <p class="text-muted mb-0">معلومات عن نقاط المياه وتوفرها.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 border rounded h-100">
+            <i class="fa-solid fa-bread-slice fa-2x mb-3"></i>
+            <h5>مخابز</h5>
+            <p class="text-muted mb-0">أماكن المخابز وحالة الازدحام.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 border rounded h-100">
+            <i class="fa-solid fa-pills fa-2x mb-3"></i>
+            <h5>صيدليات</h5>
+            <p class="text-muted mb-0">صيدليات قريبة وتوفر بعض الأدوية.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 border rounded h-100">
+            <i class="fa-solid fa-stethoscope fa-2x mb-3"></i>
+            <h5>عيادات</h5>
+            <p class="text-muted mb-0">مراكز طبية/عيادات وساعات العمل.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 border rounded h-100">
+            <i class="fa-solid fa-battery-full fa-2x mb-3"></i>
+            <h5>شحن</h5>
+            <p class="text-muted mb-0">أماكن الشحن وحالة توفر الكهرباء.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 border rounded h-100">
+            <i class="fa-solid fa-hand-holding-heart fa-2x mb-3"></i>
+            <h5>إغاثة</h5>
+            <p class="text-muted mb-0">مراكز المساعدات وخيارات التواصل.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- *************************************
+      Centers (Table + Search/Filters)
+      - بحث فوري + فلترة
+      - جدول يعرض البيانات (Rows تُضاف عبر JS)
+    ****************************************** -->
+    <section id="centers" class="container py-5">
+      <h2 class="mb-3">المراكز والخدمات</h2>
+
+      <div class="row g-2 mb-3">
+        <div class="col-md-4">
+          <input id="searchInput" class="form-control" type="text" placeholder="ابحث بالاسم أو المنطقة...">
+        </div>
+
+        <div class="col-md-4">
+          <select id="typeFilter" class="form-select">
+            <option value="all">كل الأنواع</option>
+            <option value="مياه">مياه</option>
+            <option value="مخبز">مخبز</option>
+            <option value="صيدلية">صيدلية</option>
+            <option value="عيادة">عيادة</option>
+            <option value="شحن">شحن</option>
+            <option value="إغاثة">إغاثة</option>
+          </select>
+        </div>
+
+        <div class="col-md-4">
+          <select id="statusFilter" class="form-select">
+            <option value="all">كل الحالات</option>
+            <option value="متاح">متاح</option>
+            <option value="مزدحم">مزدحم</option>
+            <option value="مغلق">مغلق</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>الاسم</th>
+              <th>النوع</th>
+              <th>المنطقة</th>
+              <th>ساعات العمل</th>
+              <th>الحالة</th>
+            </tr>
+          </thead>
+          <tbody id="centersBody"></tbody>
+        </table>
+      </div>
+
+      <small class="text-muted">* هذه بيانات تجريبية ويمكن تحديثها لاحقًا.</small>
+    </section>
+
+    <!-- =========================================
+      Updates / Portfolio
+      - صور + Cards
+      - Hover effects عبر CSS
+    ========================================= -->
+    <section id="updates" class="container py-5">
+      <h2 class="mb-4">آخر التحديثات</h2>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="update-card p-3 border rounded h-100">
+            <img class="img-fluid rounded mb-3" src="assets/images/update1.jpg" alt="Update 1">
+            <h5 class="mb-1">إضافة نقطة مياه</h5>
+            <p class="text-muted mb-0">تمت إضافة نقطة جديدة في منطقة غزة.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="update-card p-3 border rounded h-100">
+            <img class="img-fluid rounded mb-3" src="assets/images/update2.webp" alt="Update 2">
+            <h5 class="mb-1">تحديث حالة مخبز</h5>
+            <p class="text-muted mb-0">تم تعديل الحالة إلى “مزدحم”.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="update-card p-3 border rounded h-100">
+            <img class="img-fluid rounded mb-3" src="assets/images/update3.jpg" alt="Update 3">
+            <h5 class="mb-1">فتح محطة شحن</h5>
+            <p class="text-muted mb-0">محطة شحن تعمل من 12:00 حتى 20:00.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+      Media
+      - فيديو باستخدام <video>
+    ========================================= -->
+    <section id="media" class="container py-5">
+      <h2>فيديو</h2>
+      <video controls width="100%">
+        <source src="assets/video/sample.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- =========================================
+      Contact / Report Form
+      - نموذج يحتوي: Text + Email + Message
+      - Submit يضيف مركز جديد للجدول (DOM)
+    ========================================= -->
+    <section id="contact" class="container py-5">
+      <h2 class="mb-3">إبلاغ / تحديث خدمة</h2>
+      <p class="text-muted">استخدم النموذج للابلاغ أو لإضافة نقطة خدمة جديدة أو تحديث معلومة.</p>
+
+      <form id="reportForm" class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">اسم المركز</label>
+          <input id="cName" type="text" class="form-control" required>
+        </div>
+
+        
+
+        <div class="col-md-3">
+          <label class="form-label">النوع</label>
+          <select id="cType" class="form-select" required>
+            <option value="">اختر...</option>
+            <option value="مياه">مياه</option>
+            <option value="مخبز">مخبز</option>
+            <option value="صيدلية">صيدلية</option>
+            <option value="عيادة">عيادة</option>
+            <option value="شحن">شحن</option>
+            <option value="إغاثة">إغاثة</option>
+          </select>
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">الحالة</label>
+          <select id="cStatus" class="form-select" required>
+            <option value="">اختر...</option>
+            <option value="متاح">متاح</option>
+            <option value="مزدحم">مزدحم</option>
+            <option value="مغلق">مغلق</option>
+          </select>
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">المنطقة</label>
+          <input id="cArea" type="text" class="form-control" required>
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">ساعات العمل</label>
+          <input id="cHours" type="text" class="form-control" placeholder="مثال: 8:00 - 16:00" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">ملاحظة (اختياري)</label>
+          <input id="cNote" type="text" class="form-control" placeholder="مثال: قرب المسجد">
+        </div>
+
+<div class="col-md-6">
+          <label class="form-label">البريد الإلكتروني</label>
+          <input id="cEmail" type="email" class="form-control" placeholder="name@example.com" required>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label">الرسالة</label>
+          <textarea id="cMessage" class="form-control" rows="4" placeholder="اكتب تفاصيل البلاغ أو التحديث..." required></textarea>
+        </div>
+
+        <div class="col-12 d-flex gap-2">
+          <button class="btn btn-primary" type="submit">إضافة</button>
+          <button class="btn btn-outline-secondary" type="reset">مسح</button>
+        </div>
+      </form>
+
+      <!-- رسالة نجاح/خطأ تظهر عبر JS/jQuery -->
+      <div id="formMsg" class="mt-3"></div>
+    </section>
+
+  </main>
+
+  <!-- =========================================
+    Scripts
+    - jQuery + Bootstrap JS + ملف JS الخاص بالمشروع
+  ========================================= -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
